@@ -1,0 +1,19 @@
+name: Notfallversion resilience
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  client:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node --check app.js
+      - run: node --check sw.js
+      - run: node --check backup-files.js
+      - run: node --check auto-backups.js
+      - run: node --check restore.js
+      - run: node --check local-live.js
+      - run: node --test tests/*.test.cjs
