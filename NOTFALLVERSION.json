@@ -1,9 +1,9 @@
 {
   "name": "LEBEN LESEN Notfallversion 2026",
-  "version": "notfall-2026-12-13-v2",
+  "version": "notfall-2026-12-13-v3",
   "frontendBaseCommit": "b3c5e74f1305058e48174b00f187185204ef2e3b",
-  "backendSourceCommit": "9680cf87be5d582073887c3c8f335f7482ba0bff",
-  "backendSiteVersion": 1,
+  "backendSourceCommit": "b3e1af9bb62ce6bee8d120e7844b2538159a5bf3",
+  "backendSiteVersion": 2,
   "backendApi": "https://leben-lesen-abstimmung-unabhaengig.patrickoliverfischer.chatgpt.site/api",
   "url": "https://patrickfischerksa.github.io/leben-lesen-abstimmung-notfall-2026/",
   "changesFromTestedFrontend": [
@@ -12,9 +12,15 @@
     "Eigener Service-Worker-Cache",
     "Öffentliche Wiederherstellungsdokumentation",
     "Eigenständiger Abstimmungsdienst mit eigener D1-Datenbank und R2-Sicherung",
-    "Einmalige Anmeldung am neuen Dienst vor dem Anlass"
+    "Einmalige Anmeldung am neuen Dienst vor dem Anlass",
+    "Signierte laufende Standkopie vor Speicherbestätigung bei zweitem Anbieter",
+    "Verbindliche Übernahme sperrt den alten Anbieter",
+    "Automatische Auswahl ausschliesslich nach bestätigter Notfallübernahme"
   ],
   "independentBackend": true,
   "containsCredentials": false,
-  "backendProjectId": "appgprj_6b1e7dc735548191812a806cb2e64592"
+  "backendProjectId": "appgprj_6b1e7dc735548191812a806cb2e64592",
+  "standbyUrl": "https://leben-lesen-event-notfall.onrender.com",
+  "standbyRuntime": "Node.js 24 / SQLite / file archive",
+  "providerIndependent": true
 }
