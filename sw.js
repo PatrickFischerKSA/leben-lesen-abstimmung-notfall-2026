@@ -1,6 +1,6 @@
 // Only the public app shell is cached. API calls, tokens and results are never cached.
-const CACHE = 'leben-lesen-notfall-20261213-notfall1';
-const FILES = ['./', './index.html', './style.css?v=20261213-notfall1', './app.js?v=20261213-notfall1', './qr.svg', './backup-files.js?v=20261213-notfall1', './auto-backups.js?v=20261213-notfall1', './vendor/pdf-lib-1.17.1.min.js', './restore.js?v=20261213-notfall1', './local-live.js?v=20261213-notfall1'];
+const CACHE = 'leben-lesen-notfall-20261213-notfall2';
+const FILES = ['./', './index.html', './style.css?v=20261213-notfall2', './app.js?v=20261213-notfall2', './qr.svg', './backup-files.js?v=20261213-notfall2', './auto-backups.js?v=20261213-notfall2', './vendor/pdf-lib-1.17.1.min.js', './restore.js?v=20261213-notfall2', './local-live.js?v=20261213-notfall2'];
 self.addEventListener('install', event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES))));
 self.addEventListener('activate', event => event.waitUntil((async()=>{
   for(const key of await caches.keys())if(key.startsWith('leben-lesen-notfall-')&&key!==CACHE)await caches.delete(key);
